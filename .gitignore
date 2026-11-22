@@ -1,0 +1,35 @@
+# ---- STM32 HAL 库（体积大，可由 CubeMX 从 .ioc 重新生成）----
+Drivers/
+
+# ---- Keil MDK 编译输出 ----
+MDK-ARM/*/
+!MDK-ARM/startup_*.s
+Objects/
+Listings/
+DebugConfig/
+RTE/
+*.axf
+*.hex
+*.bin
+*.map
+*.lst
+*.o
+*.d
+*.crf
+*.dep
+*.htm
+*.lnp
+*.sct
+*.iex
+*.tra
+*.bak
+*.uvguix.*
+*.uvopt
+*.scvd
+
+# ---- 编辑器 / 系统 ----
+.vscode/
+.settings/
+Thumbs.db
+desktop.ini
+.DS_Store
